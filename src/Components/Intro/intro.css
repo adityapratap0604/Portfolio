@@ -1,0 +1,139 @@
+#intro {
+  height: calc(100vh - 4rem);
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.bg {
+  position: absolute;
+  top: 12rem;
+  right: 0;
+  height: 50vh;
+  width: 28vw;
+  object-fit: cover;
+  z-index: -1;
+  border-radius: 100%;
+}
+
+.introContent {
+  height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  font-size: 3rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hello {
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+
+.name {
+  color: yellow;
+}
+
+.introDesc {
+  font-size: medium;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.introButton {
+  background: white;
+  margin: 2rem 0;
+  width: 10rem;
+  height: 3.5rem;
+  font-size: large;
+  font-weight: 500;
+  border-radius: 20px;
+  border: none;
+  transition: 0.3s;
+}
+
+.introButton:hover {
+  background: yellow;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1024px) {
+  #intro {
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .introContent {
+    height: auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .bg {
+    top: 8rem;
+    right: -5vw;
+    width: 35vw;
+    height: 45vh;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .introContent {
+    font-size: 2.2rem;
+    order: 1;
+  }
+
+  .hello {
+    font-size: 1.2rem;
+  }
+
+  .bg {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 2rem auto 0;
+    display: block;
+    width: 60vw;
+    height: auto;
+    z-index: 0;
+  }
+
+  .introButton {
+    width: 8rem;
+    height: 3rem;
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #intro {
+    padding: 1.5rem;
+  }
+
+  .introContent {
+    font-size: 1.8rem;
+  }
+
+  .hello {
+    font-size: 1rem;
+  }
+
+  .introDesc {
+    font-size: 0.9rem;
+  }
+
+  .bg {
+    width: 70vw;
+    margin-top: 1.5rem;
+  }
+}

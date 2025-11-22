@@ -1,0 +1,121 @@
+.footer {
+  background: radial-gradient(circle at top left, #111 0%, #000 80%);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle glow effect */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: -150px;
+  left: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255, 255, 0, 0.2), transparent 70%);
+  filter: blur(90px);
+  z-index: 0;
+}
+
+.footer-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Logo and Description === */
+.footer-logo {
+  color: yellow;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.footer-desc {
+  color: #bbb;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+/* === Navigation Links === */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-links a:hover {
+  color: yellow;
+  transform: translateY(-2px);
+}
+
+/* === Social Icons === */
+.footer-socials {
+  display: flex;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.footer-socials a {
+  color: #ccc;
+  font-size: 1.7rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: yellow;
+  transform: scale(1.2);
+}
+
+/* === Divider === */
+.footer-divider {
+  width: 80%;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 1.5rem 0;
+}
+
+/* === Copyright === */
+.footer-bottom {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* === Responsive Design === */
+@media screen and (max-width: 768px) {
+  .footer-logo {
+    font-size: 1.7rem;
+  }
+
+  .footer-desc {
+    font-size: 0.9rem;
+    max-width: 90%;
+  }
+
+  .footer-links {
+    gap: 1rem;
+  }
+
+  .footer-socials a {
+    font-size: 1.4rem;
+  }
+}

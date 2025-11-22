@@ -1,0 +1,136 @@
+.projects-section {
+  color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+  min-height: 100vh;
+  margin-top: 10rem;
+}
+
+.projects-heading {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #f5d10d;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+
+.project-card {
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 15px;
+  width: 300px;
+  height: 200px;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 0 15px rgba(245, 209, 13, 0.15);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px rgba(245, 209, 13, 0.6);
+  border-color: #f5d10d;
+}
+
+.card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.project-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #f5d10d;
+  font-weight: 600;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #cfcfcf;
+  line-height: 1.4;
+}
+
+
+@media (max-width: 1024px) {
+  .projects-container {
+    gap: 25px;
+  }
+
+  .project-card {
+    width: 45%;
+    height: 220px;
+  }
+
+  .projects-heading {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 60px 15px;
+  }
+
+  .projects-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .project-card {
+    width: 90%;
+    height: auto;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  .project-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .project-card p {
+    font-size: 0.9rem;
+  }
+
+  .projects-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-heading {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+
+  .project-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-content {
+    padding: 18px;
+  }
+
+  .project-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .project-card p {
+    font-size: 0.85rem;
+  }
+}
