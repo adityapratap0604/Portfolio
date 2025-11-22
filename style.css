@@ -1,0 +1,16 @@
+*{
+    background: transparent;
+    margin: 0;
+    padding-top: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: rgb(30, 30, 30);
+    color: white;
+    overflow: hidden;
+    overflow-y: scroll;
+    padding-top: 5rem;
+}
